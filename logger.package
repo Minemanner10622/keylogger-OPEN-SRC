@@ -1,0 +1,19 @@
+{
+  "name": "anonymous-tracker",
+  "version": "1.0.0",
+  "description": "A creepy client-side tracker that logs visitor data to Discord.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -l 8080 .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "security",
+    "osint",
+    "discord",
+    "webhook",
+    "geolocation"
+  ],
+  "author": "DeepHat",
+  "license": "MIT"
+}
